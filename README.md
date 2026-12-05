@@ -10,7 +10,22 @@ lua/
 │   ├── keymaps.lua   basic keymaps
 │   ├── lazy.lua      lazy.nvim bootstrap and plugin loading
 │   └── mirror.lua    shared mirror URL
-└── plugins/          plugins, split by category
+└── plugins/          one file per plugin
+    ├── folke/        folke/* plugins
+    │   ├── snacks.lua
+    │   ├── which-key.lua
+    │   ├── todo-comments.lua
+    │   ├── trouble.lua
+    │   ├── lazydev.lua
+    │   └── flash.lua
+    ├── mason-org/    mason-org/* plugins
+    │   ├── mason.lua
+    │   └── mason-lspconfig.lua
+    ├── stevearc/     stevearc/* plugins
+    │   ├── oil.lua
+    │   └── conform.lua
+    └── others/       single-plugin authors
+        └── <plugin>.lua
 ```
 
 ## For Windows
