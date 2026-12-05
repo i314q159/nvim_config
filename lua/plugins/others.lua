@@ -1,15 +1,15 @@
 return {
-	-- 高亮光标下的单词
+	-- Highlight the word under the cursor
 	{
 		"sontungexpt/stcursorword",
 		opts = {},
 	},
-	-- 轻量 diff：在缓冲区中标记并操作改动块
+	-- Lightweight diff: mark and operate on changed hunks in the buffer
 	{
 		"echasnovski/mini.diff",
 		opts = {},
 	},
-	-- 屏幕上实时显示按下的按键（录屏/演示用）
+	-- Show pressed keys on screen (for screencasts/demos)
 	{
 		"nvzone/showkeys",
 		cmd = "ShowkeysToggle",
@@ -17,7 +17,7 @@ return {
 			maxkeys = 5,
 		},
 	},
-	-- 快速切换 buffer / mark / tabpage / colorscheme
+	-- Quickly switch buffers / marks / tabpages / colorschemes
 	{
 		"toppair/reach.nvim",
 		cmd = { "ReachOpen" },
@@ -26,7 +26,7 @@ return {
 			{ "<leader>b", "<cmd>ReachOpen buffers<cr>", desc = "ReachOpen Buffers" },
 		},
 	},
-	-- 提取文本中的 URL 并用选择器打开
+	-- Extract URLs from text and open them with a picker
 	{
 		"axieax/urlview.nvim",
 		keys = {
@@ -34,7 +34,7 @@ return {
 		},
 		opts = {},
 	},
-	-- 在 VSCode 中打开当前文件/项目
+	-- Open the current file/project in VSCode
 	{
 		"xlboy/vscode-opener.nvim",
 		keys = {

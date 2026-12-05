@@ -1,4 +1,4 @@
--- 各文件类型对应的格式化工具
+-- Formatters by file type
 local fmt_settings = {
 	lua = {
 		"stylua",
@@ -12,11 +12,11 @@ local fmt_settings = {
 }
 
 return {
-	-- 调用外部格式化工具格式化代码
+	-- Format code with external formatters
 	{
 		"sbdchd/neoformat",
 	},
-	-- 保存时自动格式化，按文件类型选择工具（LSP 作为兜底）
+	-- Format on save using per-filetype formatters (LSP as fallback)
 	{
 		"stevearc/conform.nvim",
 		opts = {
@@ -26,12 +26,12 @@ return {
 			},
 		},
 	},
-	-- 光标在行首按 <Tab> 时像 VSCode 一样自动缩进
+	-- VSCode-like auto indent when pressing <Tab> at column 1
 	{
 		"vidocqh/auto-indent.nvim",
 		opts = {},
 	},
-	-- 缩进参考线
+	-- Indent guides
 	{
 		"lukas-reineke/indent-blankline.nvim",
 		main = "ibl",

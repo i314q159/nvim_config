@@ -1,9 +1,9 @@
 return {
-	-- 文件浏览器：像编辑缓冲区一样增删改文件
+	-- File explorer: edit the filesystem like a buffer
 	{
 		"stevearc/oil.nvim",
 		opts = {},
-		-- 文件类型图标
+		-- File type icons
 		dependencies = { "nvim-tree/nvim-web-devicons" },
 		keys = {
 			{ "<leader>e", "<cmd>Oil .<cr>", desc = "Oil root directory" },

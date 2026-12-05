@@ -1,5 +1,5 @@
 return {
-	-- 补全下拉菜单使用 treesitter 语法高亮
+	-- Treesitter-based syntax highlighting for the completion menu
 	{
 		"xzbdmw/colorful-menu.nvim",
 		opts = {},

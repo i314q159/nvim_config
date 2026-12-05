@@ -1,2 +1,2 @@
--- GitHub 镜像地址，lazy.nvim 与 mason.nvim 共用
+-- GitHub mirror shared by lazy.nvim and mason.nvim
 return "https://gh-proxy.org/"

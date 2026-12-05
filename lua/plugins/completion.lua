@@ -1,5 +1,5 @@
 return {
-	-- 补全引擎：LSP、路径、snippet，回车确认
+	-- Completion engine: LSP, paths, snippets; Enter to accept
 	{
 		"saghen/blink.cmp",
 		version = "1.*",

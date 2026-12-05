@@ -1,5 +1,5 @@
 return {
-	-- 主题合集（dayfox、carbonfox、nightfox 等）
+	-- Theme collection (dayfox, carbonfox, nightfox, ...)
 	{
 		"EdenEast/nightfox.nvim",
 	},

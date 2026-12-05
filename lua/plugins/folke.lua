@@ -1,5 +1,5 @@
 return {
-	-- 按键提示：输入 <leader> 等前缀时弹窗显示可用键位
+	-- Key hints: show available keybindings in a popup after <leader> etc.
 	{
 		"folke/which-key.nvim",
 		event = "VeryLazy",
@@ -13,12 +13,12 @@ return {
 			{ "<leader>k", "<cmd>WhichKey<cr>", desc = "WhichKey" },
 		},
 	},
-	-- 高亮 TODO / FIXME / NOTE 等注释，并支持搜索
+	-- Highlight TODO / FIXME / NOTE comments and search them
 	{
 		"folke/todo-comments.nvim",
 		opts = {},
 	},
-	-- 底部列表窗口：诊断、引用、符号等
+	-- Bottom list window for diagnostics, references, symbols, etc.
 	{
 		"folke/trouble.nvim",
 		opts = {
@@ -27,7 +27,7 @@ return {
 			auto_close = true,
 		},
 	},
-	-- 为 Neovim 配置的 Lua 代码提供 lua_ls 补全与类型提示
+	-- lua_ls completion and type hints for Neovim config
 	{
 		"folke/lazydev.nvim",
 		opts = {},

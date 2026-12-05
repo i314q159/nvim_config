@@ -1,6 +1,6 @@
 local mirror = require("config.mirror")
 
--- 需要安装的 LSP 与工具
+-- LSP servers and tools to install
 local lsp_server = {
 	"lua_ls",
 	"stylua",
@@ -10,7 +10,7 @@ local lsp_server = {
 }
 
 return {
-	-- 把 mason 安装的 LSP 自动注册到 nvim-lspconfig
+	-- Registers mason-installed LSP servers with nvim-lspconfig
 	{
 		"mason-org/mason-lspconfig.nvim",
 		dependencies = {
@@ -18,7 +18,7 @@ return {
 		},
 		opts = {},
 	},
-	-- LSP / linter / formatter 的安装管理器
+	-- Installer/manager for LSP servers, linters and formatters
 	{
 		"mason-org/mason.nvim",
 		opts = {
@@ -35,14 +35,14 @@ return {
 			},
 		},
 	},
-	-- 启动时自动安装 ensure_installed 中列出的工具
+	-- Installs the tools listed in ensure_installed on startup
 	{
 		"WhoIsSethDaniel/mason-tool-installer.nvim",
 		opts = {
 			ensure_installed = lsp_server,
 		},
 	},
-	-- 右下角显示 LSP 加载进度
+	-- Shows LSP loading progress in the bottom-right corner
 	{
 		"j-hui/fidget.nvim",
 		opts = {},
