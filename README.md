@@ -18,6 +18,9 @@ lua/
     │                 lazydev, flash, ts-comments
     ├── mason-org/    mason, mason-lspconfig
     ├── stevearc/     oil, conform
+    ├── echasnovski/  mini.ai, mini.align, mini.diff, mini.hipatterns,
+    │                 mini.splitjoin, mini.statusline, mini.surround,
+    │                 mini.tabline
     └── others/       all single-plugin authors
 ```
 
