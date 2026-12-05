@@ -32,6 +32,8 @@ vim.o.writebackup = false
 -- vim.opt
 vim.opt.completeopt = { "menu", "menuone", "noselect" }
 vim.opt.termguicolors = true
+-- I: skip the Neovim intro/welcome message on startup
+vim.opt.shortmess:append("I")
 
 -- vim.g
 vim.g.encoding = "utf-8"
