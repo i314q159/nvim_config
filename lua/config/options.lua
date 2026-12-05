@@ -2,7 +2,7 @@
 vim.o.autochdir = false
 vim.o.autoindent = true
 vim.o.autoread = true
-vim.o.background = "dark"
+vim.o.background = "light"
 vim.o.backup = false
 vim.o.clipboard = "unnamedplus"
 vim.o.cmdheight = 0

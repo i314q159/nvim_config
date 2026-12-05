@@ -1,4 +1,5 @@
 return {
+	-- 补全引擎：LSP、路径、snippet，回车确认
 	{
 		"saghen/blink.cmp",
 		version = "1.*",

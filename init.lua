@@ -13,4 +13,4 @@ vim.cmd("packloadall")
 vim.pack.add({
 	{ src = require("config.mirror") .. "https://github.com/catppuccin/nvim", name = "catppuccin" },
 })
-vim.cmd.colorscheme("carbonfox")
+vim.cmd.colorscheme("dayfox")
